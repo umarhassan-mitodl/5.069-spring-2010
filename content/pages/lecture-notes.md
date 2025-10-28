@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a list of lecture topics for the course along with
   presentations from each lecture session.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

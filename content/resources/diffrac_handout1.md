@@ -6,8 +6,6 @@ description: Lecture presentation on X-rays and matter, X-ray generation, a diff
 file: /courses/5-069-crystal-structure-analysis-spring-2010/248adb9483f127b4d815fb4d06042e0a_diffrac_handout1.pdf
 file_size: 308002
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

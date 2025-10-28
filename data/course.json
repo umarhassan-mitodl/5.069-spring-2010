@@ -32,7 +32,6 @@
     "website": "5-069-crystal-structure-analysis-spring-2010"
   },
   "course_title": "Crystal Structure Analysis",
-  "hide_download": true,
   "course_description": "This course covers the following topics: X-ray diffraction: symmetry, space groups, geometry of diffraction, structure factors, phase problem, direct methods, Patterson methods, electron density maps, structure refinement, how to grow good crystals, powder methods, limits of X-ray diffraction methods, and structure data bases.\n",
   "department_numbers": [
     "5"
@@ -43,7 +42,6 @@
     "content": "1e17c3be-8fb1-fde9-cfaa-fb9d623c01bb",
     "website": "5-069-crystal-structure-analysis-spring-2010"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Lecture Notes"
   ],

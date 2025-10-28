@@ -5,8 +5,6 @@ description: Lecture presentation on anomalous scattering, absorption of X-ray p
 file: /courses/5-069-crystal-structure-analysis-spring-2010/1fb7075fe175265fc8a2b42ce540921f_anomal_hand1_rev.pdf
 file_size: 724778
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
